@@ -20,7 +20,7 @@ author: Some Person
 ###############################################
 
 navbar-links:
-  About Me: "About Alonso Ramirez"
+  About Me: "aboutme"
 
 
 ################
@@ -50,8 +50,7 @@ social-network-links:
   email: "alonsoramirez1@gmail.com"
   github: alonsoramirez
   whatsapp: +50377426564
-
-#  linkedin: daattali
+  linkedin: alonsoramirez1995
 
 
 # If you want your website to generate an RSS feed, provide a description
