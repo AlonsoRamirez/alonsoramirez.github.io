@@ -1,16 +1,9 @@
 ---
 description: QA Automation Engineer / SDET with 5+ years in software quality, based in El Salvador.
 layout: page
-title: Welcome to my Portfolio | Alonso Ramirez
-subtitle: Alonso Ramírez -- QA Automation Engineer / SDET · San Salvador, El Salvador · Open to remote roles
+title: Who am I?
 ---
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Open%20to-Remote%20Roles-2EAD33?style=for-the-badge" alt="Open to remote roles">
-  <img src="https://img.shields.io/badge/Based%20in-El%20Salvador-0A66C2?style=for-the-badge" alt="Based in El Salvador">
-  <a href="https://www.linkedin.com/in/alonsoramirez1995/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:alonsoramirez1@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-</p>
 
 ## 👋 Hi, I'm Alonso
 
