@@ -124,7 +124,7 @@ I treat AI output as a draft, not a final answer: I review every test case, beca
 
 ## 🌎 Languages
 
-🇸🇻 Spanish (native) · 🇺🇸 English (advanced) · 🇧🇷 Portuguese (basic) · 🇮🇹 Italian (basic)
+🇸🇻 Spanish (native) · 🇺🇸 English (advanced) 
 
 ---
 
