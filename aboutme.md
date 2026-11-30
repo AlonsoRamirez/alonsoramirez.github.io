@@ -109,7 +109,7 @@ I treat AI output as a draft, not a final answer: I review every test case, beca
 | **Associate's degree, Computer Science** | Universidad Don Bosco · 2014 – 2015 |
 
 ![Scrum Master](https://img.shields.io/badge/Registered-Scrum%20Master-2E7D32?style=flat-square)
-![Product Owner](https://img.shields.io/badge/Registered-Product%20Owner-2E7D32?style=flat-square)
+![ASTQB](https://img.shields.io/badge/Registered-ASTQB-2E7D32?style=flat-square)
 ![Kanban](https://img.shields.io/badge/Team-Kanban%20Practitioner-2E7D32?style=flat-square)
 ![IBM Design Thinking](https://img.shields.io/badge/IBM-Enterprise%20Design%20Thinking-0F62FE?style=flat-square)
 
